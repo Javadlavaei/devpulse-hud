@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "devpulse-hud"
-version = "0.1.0"
+version = "0.3.0"
 description = "Zero-dependency live developer HUD widget for CPU/RAM/disk, listening ports, git repos, and focus timer"
 readme = "README.md"
 license = "MIT"

@@ -1,6 +1,6 @@
 # devpulse-hud
 
-Zero-dependency live developer HUD widget for terminal and browser. Monitors CPU load, RAM, disk, active listening ports, local Git repository cleanliness, and includes a built-in Pomodoro focus timer.
+Live developer status HUD for terminal and browser using only the Python standard library. Tracks CPU load, RAM, disk, listening ports, local Git repo cleanliness, and includes a Pomodoro timer.
 
 ## Install
 

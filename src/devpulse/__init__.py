@@ -1,4 +1,4 @@
-__version__ = "0.1.0"
+__version__ = "0.3.0"
 
 from devpulse.git_watch import RepoStatus, scan_repos
 from devpulse.metrics import SystemSnapshot, get_system_snapshot
